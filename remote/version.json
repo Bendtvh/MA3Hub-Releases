@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0.11",
-  "apkUrl": "https://github.com/Bendtvh/MA3Hub-Releases/releases/download/remote-v1.0.11/MA3Remote.apk",
-  "notes": "OSC-regel 3 / poort 8020 als standaard voor MA3 -> remote (Hub houdt 8000/8010)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Pk3bJwQZKGTcgqn1VQcPXK"
+  "versionCode": 12,
+  "versionName": "1.0.12",
+  "apkUrl": "https://github.com/Bendtvh/MA3Hub-Releases/releases/download/remote-v1.0.12/MA3Remote.apk",
+  "notes": "Diagnose: luisterpoort en aantal ontvangen berichten in Setup, sync-berichten in OSC monitor\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Pk3bJwQZKGTcgqn1VQcPXK"
 }
