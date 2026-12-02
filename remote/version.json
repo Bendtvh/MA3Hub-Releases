@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.7",
-  "apkUrl": "https://github.com/Bendtvh/MA3Hub-Releases/releases/download/remote-v1.0.7/MA3Remote.apk",
-  "notes": "Stabielere verbinding: vast aan wifi, wifi wakker houden, zelfherstel, herverbinden-knop\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Pk3bJwQZKGTcgqn1VQcPXK"
+  "versionCode": 8,
+  "versionName": "1.0.8",
+  "apkUrl": "https://github.com/Bendtvh/MA3Hub-Releases/releases/download/remote-v1.0.8/MA3Remote.apk",
+  "notes": "Dimmer/Zoom/Focus/Iris/kleur als 0-100% schuiven (At Percent), Pan/Tilt blijven relatief; RGB-encoders\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Pk3bJwQZKGTcgqn1VQcPXK"
 }
