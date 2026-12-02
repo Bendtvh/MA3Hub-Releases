@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.5",
-  "apkUrl": "https://github.com/Bendtvh/MA3Hub-Releases/releases/download/remote-v1.0.5/MA3Remote.apk",
-  "notes": "Instellingen automatisch bewaren, testknop, verbindingshulp en IP van de gsm\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Pk3bJwQZKGTcgqn1VQcPXK"
+  "versionCode": 6,
+  "versionName": "1.0.6",
+  "apkUrl": "https://github.com/Bendtvh/MA3Hub-Releases/releases/download/remote-v1.0.6/MA3Remote.apk",
+  "notes": "Show-tab met echte groepen en presets, Gobo-tab met wielen, MA3RemoteSync-plugin\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Pk3bJwQZKGTcgqn1VQcPXK"
 }
