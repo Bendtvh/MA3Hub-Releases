@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.8",
-  "apkUrl": "https://github.com/Bendtvh/MA3Hub-Releases/releases/download/remote-v1.0.8/MA3Remote.apk",
-  "notes": "Dimmer/Zoom/Focus/Iris/kleur als 0-100% schuiven (At Percent), Pan/Tilt blijven relatief; RGB-encoders\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Pk3bJwQZKGTcgqn1VQcPXK"
+  "versionCode": 9,
+  "versionName": "1.0.9",
+  "apkUrl": "https://github.com/Bendtvh/MA3Hub-Releases/releases/download/remote-v1.0.9/MA3Remote.apk",
+  "notes": "Nieuw design in MA3-stijl, aparte Groups- en Presets-tab, Gobo-tab en gobo-sync verwijderd\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Pk3bJwQZKGTcgqn1VQcPXK"
 }
