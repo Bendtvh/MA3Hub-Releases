@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.9",
-  "apkUrl": "https://github.com/Bendtvh/MA3Hub-Releases/releases/download/remote-v1.0.9/MA3Remote.apk",
-  "notes": "Nieuw design in MA3-stijl, aparte Groups- en Presets-tab, Gobo-tab en gobo-sync verwijderd\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Pk3bJwQZKGTcgqn1VQcPXK"
+  "versionCode": 10,
+  "versionName": "1.0.10",
+  "apkUrl": "https://github.com/Bendtvh/MA3Hub-Releases/releases/download/remote-v1.0.10/MA3Remote.apk",
+  "notes": "Plugin v1.2: command line naar Root, stoppen met duidelijke melding als SendOSC mislukt\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Pk3bJwQZKGTcgqn1VQcPXK"
 }
