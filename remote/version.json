@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.13",
-  "apkUrl": "https://github.com/Bendtvh/MA3Hub-Releases/releases/download/remote-v1.0.13/MA3Remote.apk",
-  "notes": "Groep-filters (Dim/Col/Pos/All/Front/Strobe/Blinder, combineerbaar), zoekveld, filters bewerkbaar in Setup\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Pk3bJwQZKGTcgqn1VQcPXK"
+  "versionCode": 14,
+  "versionName": "1.1.14",
+  "apkUrl": "https://github.com/Bendtvh/MA3Hub-Releases/releases/download/remote-v1.1.14/MA3Remote.apk",
+  "notes": "MA3 Remote 1.1: 15 faders in MA3-stijl met sequence/cue-info, plugin v1.4 (executors per page), slimme terugknop, opruimen\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Pk3bJwQZKGTcgqn1VQcPXK"
 }
